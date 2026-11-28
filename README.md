@@ -1,10 +1,12 @@
 # ONYX-Pro Firmware Releases
 
-Official firmware releases for the ONYX-Pro robotic chess system.
+Official RP2040 firmware releases for **ONYX-Pro**, a DIY autonomous chess robot combining robotics, custom electronics, embedded programming and artificial intelligence.
 
-ONYX-Pro is an integrated robotic chess platform combining custom mechanical design, dedicated electronics, embedded firmware and Raspberry Pi software.
+ONYX-Pro features a SCARA robotic arm, magnetic chess piece detection, RP2040-based closed-loop motion control and Raspberry Pi software powered by the Stockfish chess engine.
 
-This repository provides the official compiled firmware binaries specifically developed for the ONYX-Pro motion-control hardware.
+This repository provides the official compiled firmware developed specifically for the ONYX-Pro motion-control hardware, including the RP2040-Zero board.
+
+All firmware releases are published through GitHub Releases.
 
 ## Downloads
 
